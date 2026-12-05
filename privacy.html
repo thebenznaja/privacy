@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>นโยบายความเป็นส่วนตัว — NBU Smart Library</title>
+<!-- เนื้อหาต้องตรงกับ lib/views/settings/privacy_policy_screen.dart -->
+<style>
+  :root { --blue: #0D6EFD; --text: #1f2937; --muted: #6b7280; --bg: #f5f7fb; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+         font: 16px/1.7 "Sarabun", "Noto Sans Thai", system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 20px 48px; }
+  h1 { font-size: 1.6rem; margin: 0 0 4px; }
+  .sub { color: var(--muted); margin: 0 0 24px; font-size: .95rem; }
+  .intro { background: rgba(13,110,253,.08); border-radius: 14px; padding: 16px 18px; margin-bottom: 28px; }
+  h2 { color: var(--blue); font-size: 1.15rem; margin: 28px 0 8px; }
+  ul { margin: 0; padding-left: 1.3em; }
+  li { margin: 2px 0; }
+  .contact { background: #fff; border: 1px solid #e5e7eb; border-radius: 14px; padding: 14px 18px; }
+  a { color: var(--blue); }
+  footer { color: var(--muted); font-size: .85rem; margin-top: 36px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>นโยบายความเป็นส่วนตัว</h1>
+  <p class="sub">แอปพลิเคชัน NBU Smart Library · สำนักวิทยบริการ มหาวิทยาลัยนอร์ทกรุงเทพ</p>
+
+  <p class="intro">สำนักวิทยบริการ มหาวิทยาลัยนอร์ทกรุงเทพ ให้ความสำคัญกับข้อมูลส่วนบุคคลของคุณ
+    ตาม พ.ร.บ.คุ้มครองข้อมูลส่วนบุคคล พ.ศ. 2562 (PDPA)</p>
+
+  <h2>ข้อมูลที่เราเก็บ</h2>
+  <ul>
+    <li>รหัสผู้ใช้ ชื่อ-นามสกุล คณะ/สาขา อีเมล เบอร์โทร (จากระบบสมาชิกห้องสมุด)</li>
+    <li>ประวัติการจองห้อง และข้อความแชทกับเจ้าหน้าที่</li>
+    <li>รายการยืม-คืนหนังสือ (ดึงจากระบบห้องสมุด Koha เพื่อแสดงในแอป)</li>
+    <li>รหัสอุปกรณ์สำหรับส่งการแจ้งเตือน (FCM token)</li>
+    <li>ข้อมูลข้อผิดพลาดของแอป (Crash report) ที่ไม่ระบุตัวตน</li>
+  </ul>
+
+  <h2>วัตถุประสงค์</h2>
+  <ul>
+    <li>ยืนยันตัวตนและให้บริการจองห้อง ค้นหา และยืม-คืนทรัพยากร</li>
+    <li>แจ้งเตือนกำหนดคืนหนังสือ เวลาใช้ห้อง ข่าวสาร และข้อความจากเจ้าหน้าที่</li>
+    <li>ตอบคำถามผ่านแชท</li>
+    <li>ปรับปรุงความเสถียรของแอป</li>
+  </ul>
+
+  <h2>การเก็บรักษาและความปลอดภัย</h2>
+  <ul>
+    <li>ข้อมูลเก็บในระบบของห้องสมุดมหาวิทยาลัย เข้าถึงได้เฉพาะเจ้าหน้าที่ที่เกี่ยวข้อง</li>
+    <li>รหัสผ่านในเครื่องถูกเข้ารหัสด้วย Android Keystore</li>
+    <li>ไม่ขายหรือเปิดเผยข้อมูลแก่บุคคลภายนอก เว้นแต่กฎหมายกำหนด</li>
+    <li>ผู้ให้บริการที่ใช้: Google (Apps Script, Firebase Cloud Messaging, Crashlytics)
+      ซึ่งอาจจัดเก็บข้อมูลบนเซิร์ฟเวอร์นอกประเทศไทย ภายใต้มาตรฐานการคุ้มครองข้อมูลของผู้ให้บริการ</li>
+  </ul>
+
+  <h2>ระยะเวลาการเก็บรักษา</h2>
+  <ul>
+    <li>ข้อมูลบัญชีผู้ใช้: ตลอดระยะเวลาที่มีสถานภาพเป็นนักศึกษาหรือบุคลากร</li>
+    <li>ประวัติการจองห้อง: 2 ปี</li>
+    <li>ข้อความแชทกับเจ้าหน้าที่: 1 ปี</li>
+    <li>รหัสอุปกรณ์สำหรับแจ้งเตือน: ลบเมื่อออกจากระบบหรือปิดการแจ้งเตือน</li>
+  </ul>
+  <p>เมื่อครบกำหนด ข้อมูลจะถูกลบหรือทำให้ไม่สามารถระบุตัวบุคคลได้</p>
+
+  <h2>สิทธิของคุณ</h2>
+  <p>คุณมีสิทธิขอเข้าถึง แก้ไข ลบ หรือคัดค้านการประมวลผลข้อมูลส่วนบุคคล และถอนความยินยอมได้ทุกเมื่อ
+    โดยติดต่อเจ้าหน้าที่คุ้มครองข้อมูลส่วนบุคคล แชทในแอป หรือเคาน์เตอร์บริการ
+    การปิดการแจ้งเตือนทำได้ในหน้าการตั้งค่าของแอป</p>
+
+  <h2>ติดต่อเจ้าหน้าที่คุ้มครองข้อมูลส่วนบุคคล</h2>
+  <div class="contact">
+    คุณเพิ่มทรัพย์ ศรีสุวรรณ<br>
+    อีเมล: <a href="mailto:library@northbkk.ac.th">library@northbkk.ac.th</a><br>
+    โทร: <a href="tel:025331000">02-533-1000</a> ต่อ 536
+  </div>
+
+  <footer>นโยบายเวอร์ชัน 1 · มีผลตั้งแต่วันที่ 5 ธันวาคม 2569</footer>
+</main>
+</body>
+</html>
